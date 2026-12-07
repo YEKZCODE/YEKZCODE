@@ -1,0 +1,7 @@
+YEKZCODE - alles in één map
+
+Open index.html om de hoofdwebsite te starten.
+Alle bestanden staan direct in deze map; lokale verwijzingen zijn aangepast.
+De projectpagina's hebben unieke bestandsnamen om conflicten tussen meerdere index.html- en style.css-bestanden te voorkomen.
+
+Let op: de oorspronkelijke ZIP bevatte geen workshop.svg. De ontbrekende afbeeldingsfallback is daarom gekoppeld aan de meegeleverde Image4.png.
